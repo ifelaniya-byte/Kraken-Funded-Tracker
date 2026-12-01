@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Aave",
+    "ticker": "AAVE"
+  },
+  {
+    "name": "aixbt by Virtuals",
+    "ticker": "AIXBT"
+  },
+  {
+    "name": "Algorand",
+    "ticker": "ALGO"
+  },
+  {
+    "name": "Aptos",
+    "ticker": "APT"
+  },
+  {
+    "name": "Arbitrum",
+    "ticker": "ARB"
+  },
+  {
+    "name": "Aster",
+    "ticker": "ASTER"
+  },
+  {
+    "name": "Avalanche",
+    "ticker": "AVAX"
+  },
+  {
+    "name": "Bitcoin",
+    "ticker": "BTC"
+  },
+  {
+    "name": "Bitcoin Cash",
+    "ticker": "BCH"
+  },
+  {
+    "name": "Bittensor",
+    "ticker": "TAO"
+  },
+  {
+    "name": "BNB Chain",
+    "ticker": "BNB"
+  },
+  {
+    "name": "Bonk",
+    "ticker": "BONK"
+  },
+  {
+    "name": "Cardano",
+    "ticker": "ADA"
+  },
+  {
+    "name": "Celestia",
+    "ticker": "TIA"
+  },
+  {
+    "name": "Chainlink",
+    "ticker": "LINK"
+  },
+  {
+    "name": "Cosmos",
+    "ticker": "ATOM"
+  },
+  {
+    "name": "Curve DAO Token",
+    "ticker": "CRV"
+  },
+  {
+    "name": "Dogecoin",
+    "ticker": "DOGE"
+  },
+  {
+    "name": "dogwifhat",
+    "ticker": "WIF"
+  },
+  {
+    "name": "Ethena",
+    "ticker": "ENA"
+  },
+  {
+    "name": "Etherfi",
+    "ticker": "ETHFI"
+  },
+  {
+    "name": "Ethereum",
+    "ticker": "ETH"
+  },
+  {
+    "name": "Ethereum Classic",
+    "ticker": "ETC"
+  },
+  {
+    "name": "Fartcoin",
+    "ticker": "FARTCOIN"
+  },
+  {
+    "name": "Filecoin",
+    "ticker": "FIL"
+  },
+  {
+    "name": "Floki",
+    "ticker": "FLOKI"
+  },
+  {
+    "name": "Grass",
+    "ticker": "GRASS"
+  },
+  {
+    "name": "Hedera",
+    "ticker": "HBAR"
+  },
+  {
+    "name": "Hyperliquid",
+    "ticker": "HYPE"
+  },
+  {
+    "name": "Injective",
+    "ticker": "INJ"
+  },
+  {
+    "name": "Internet Computer",
+    "ticker": "ICP"
+  },
+  {
+    "name": "Jito",
+    "ticker": "JTO"
+  },
+  {
+    "name": "Jupiter",
+    "ticker": "JUP"
+  },
+  {
+    "name": "Kaito",
+    "ticker": "KAITO"
+  },
+  {
+    "name": "LayerZero",
+    "ticker": "ZRO"
+  },
+  {
+    "name": "LIDO DAO",
+    "ticker": "LDO"
+  },
+  {
+    "name": "Lighter",
+    "ticker": "LIGHTER"
+  },
+  {
+    "name": "Litecoin",
+    "ticker": "LTC"
+  },
+  {
+    "name": "Lumen (Stellar)",
+    "ticker": "XLM"
+  },
+  {
+    "name": "Monad",
+    "ticker": "MON"
+  },
+  {
+    "name": "Moo Deng",
+    "ticker": "MOODENG"
+  },
+  {
+    "name": "NEAR Protocol",
+    "ticker": "NEAR"
+  },
+  {
+    "name": "Official Trump",
+    "ticker": "TRUMP"
+  },
+  {
+    "name": "Ondo",
+    "ticker": "ONDO"
+  },
+  {
+    "name": "Optimism",
+    "ticker": "OP"
+  },
+  {
+    "name": "Peanut the Squirrel",
+    "ticker": "PNUT"
+  },
+  {
+    "name": "Pendle",
+    "ticker": "PENDLE"
+  },
+  {
+    "name": "Pepe",
+    "ticker": "PEPE"
+  },
+  {
+    "name": "Plasma",
+    "ticker": "XPL"
+  },
+  {
+    "name": "Polkadot",
+    "ticker": "DOT"
+  },
+  {
+    "name": "Polygon",
+    "ticker": "POL"
+  },
+  {
+    "name": "Popcat",
+    "ticker": "POPCAT"
+  },
+  {
+    "name": "Pudgy Penguins",
+    "ticker": "PENGU"
+  },
+  {
+    "name": "PUMP",
+    "ticker": "PUMP"
+  },
+  {
+    "name": "Render",
+    "ticker": "RENDER"
+  },
+  {
+    "name": "Shiba Inu",
+    "ticker": "SHIB"
+  },
+  {
+    "name": "Solana",
+    "ticker": "SOL"
+  },
+  {
+    "name": "Sonic",
+    "ticker": "S"
+  },
+  {
+    "name": "Stacks",
+    "ticker": "STX"
+  },
+  {
+    "name": "Sui",
+    "ticker": "SUI"
+  },
+  {
+    "name": "TRON",
+    "ticker": "TRX"
+  },
+  {
+    "name": "Uniswap",
+    "ticker": "UNI"
+  },
+  {
+    "name": "Virtuals Protocol",
+    "ticker": "VIRTUAL"
+  },
+  {
+    "name": "Worldcoin",
+    "ticker": "WLD"
+  },
+  {
+    "name": "XRP",
+    "ticker": "XRP"
+  },
+  {
+    "name": "Zcash",
+    "ticker": "ZEC"
+  }
+]
